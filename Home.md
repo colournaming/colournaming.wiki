@@ -27,3 +27,7 @@ Check the translation on https://dev.colornaming.net.  If the dev site is correc
 # SSL
 
 The SSL certificates are provided by Let's Encrypt.  The certificates need to be refreshed every 3 months.  A cronjob is configured on the server to restart the router container once a month which should update the certificates if necessary.
+
+# CI
+
+Testing and deployment is automated on CircleCI.  Changes pushed to the develop branch will update https://dev.colornaming.net, changes to the master branch will update the main site.

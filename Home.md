@@ -23,3 +23,7 @@ Check the translation on https://dev.colornaming.net.  If the dev site is correc
 * There must be no line-breaks in the translated text
 * The translation must include any HTML found in the English version
 * Translators should use HTML entities where necessary
+
+# SSL
+
+The SSL certificates are provided by Let's Encrypt.  The certificates need to be refreshed every 3 months.  A cronjob is configured on the server to restart the router container once a month which should update the certificates if necessary.

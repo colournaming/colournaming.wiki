@@ -2,7 +2,7 @@ Welcome to the colournaming wiki!
 
 # Procedure for updating the translations
 
-You will need to setup a virtualenv with pybabel installed before performing this.  `[column]` should be replaced with the spreadsheet column of the language you are updating e.g. D for Russian.
+You will need to setup a virtualenv with pybabel installed before performing this.  `[column]` should be replaced with the spreadsheet column of the language you are updating e.g. D for Russian. `[lang]` should be replaced with eg 'ru'
 
 ```
 cd /path/to/colournaming
